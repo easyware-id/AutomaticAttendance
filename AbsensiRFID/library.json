@@ -1,0 +1,13 @@
+{
+  "name": "AbsensiRFID",
+  "version": "1.0.0",
+  "description": "Sistem absensi RFID ESP32 dengan web admin, LittleFS, dan LCD I2C",
+  "keywords": ["esp32", "rfid", "attendance", "mfrc522"],
+  "frameworks": "arduino",
+  "platforms": ["espressif32", "atmelavr"],
+  "headers": "AbsensiRFID.h",
+  "dependencies": [
+    { "owner": "makerspaceleiden", "name": "MFRC522-spi-i2c-uart-async", "version": "^1.5.1" },
+    { "owner": "marcoschwartz", "name": "LiquidCrystal_I2C", "version": "^1.1.4" }
+  ]
+}
