@@ -1,3 +1,7 @@
+Dibuat oleh R.SA AKA Tachyon untuk mempermudah kehidupan WNI
+Disahkan oleh Easyware Electronics
+Gunakan sebaik baiknya
+
 #include <Arduino.h>
 #include <AbsensiRFID.h>
 
